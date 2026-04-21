@@ -6,6 +6,8 @@ import { fileURLToPath } from "url";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
+// A simple static file server that serves files from the "public" directory.
+
 function getContentType(filePath) {
   if (filePath.endsWith(".html")) return "text/html";
   if (filePath.endsWith(".css")) return "text/css";
